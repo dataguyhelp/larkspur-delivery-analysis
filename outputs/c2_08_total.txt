@@ -1,0 +1,9 @@
+missing order_total: 25
+count    2755.0
+mean      34.29
+std       10.86
+min        14.0
+25%       26.36
+50%       33.08
+75%       40.66
+max       98.89

@@ -1,0 +1,2 @@
+rows before and after the merge: 2827 2827
+deliveries with no distance: 178

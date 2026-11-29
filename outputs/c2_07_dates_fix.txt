@@ -1,0 +1,11 @@
+ordered_at      datetime64[us]
+promised_by     datetime64[us]
+delivered_at    datetime64[us]
+unparsed ordered_at: 0
+unparsed promised_by: 0
+missing delivered_at: 87
+status
+Delivered    2670
+Cancelled      87
+Refunded       23
+87 of the cancelled have no time (expected)

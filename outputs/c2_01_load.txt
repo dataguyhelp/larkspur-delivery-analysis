@@ -1,0 +1,5 @@
+(2827, 8) (4, 4)
+  Delivery ID Driver       Zone          Ordered At         Promised By        Delivered At Order Total     Status
+0     D-10439    Ben  Riverside    2026-09-15 18:43    2026-09-15 19:23    2026-09-15 19:27      $44.12  Delivered
+1     D-10538  Carla  Hillcrest  9/17/2026 12:52 PM  9/17/2026 01:37 PM  9/17/2026 01:54 PM      $32.54  Delivered
+2     D-10905  Carla  Hillcrest  9/27/2026 12:29 PM  9/27/2026 01:14 PM  9/27/2026 01:02 PM      $39.26  Delivered

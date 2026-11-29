@@ -1,0 +1,2 @@
+['CENTRAL ', 'Central', 'East gate', 'Eastgate', 'Hill crest', 'Hillcrest', 'Riverside', 'Riverside ', 'central', 'eastgate ', 'hillcrest', 'riverside']
+['ANA', 'Ana', 'BEN', 'Ben', 'CARLA', 'Carla', 'DEV', 'Dev', 'ELIF', 'Elif', 'MARCO', 'Marco', 'TEST', 'ana ', 'ben ', 'carla ', 'dev ', 'elif ', 'marco ']

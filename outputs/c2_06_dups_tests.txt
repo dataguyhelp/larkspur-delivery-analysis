@@ -1,0 +1,4 @@
+exact duplicate rows: 35
+rows after drop_duplicates: 2792
+test orders (driver TEST): 12
+rows: 2827 -> 2780

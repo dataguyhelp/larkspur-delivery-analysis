@@ -1,0 +1,15 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 2827 entries, 0 to 2826
+Data columns (total 8 columns):
+ #   Column        Non-Null Count  Dtype
+---  ------        --------------  -----
+ 0   Delivery ID   2827 non-null   str  
+ 1   Driver        2827 non-null   str  
+ 2   Zone          2827 non-null   str  
+ 3   Ordered At    2827 non-null   str  
+ 4   Promised By   2827 non-null   str  
+ 5   Delivered At  2738 non-null   str  
+ 6   Order Total   2802 non-null   str  
+ 7   Status        2827 non-null   str  
+dtypes: str(8)
+memory usage: 176.8 KB

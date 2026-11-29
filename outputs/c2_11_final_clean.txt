@@ -1,0 +1,1 @@
+clean rows: 2772 | measured (not cancelled): 2685

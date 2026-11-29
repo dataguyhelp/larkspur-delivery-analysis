@@ -1,0 +1,11 @@
+period     Sep 1 to Oct 4  Oct 5 to Nov 15
+zone                                      
+Central               6.1              6.5
+Eastgate              NaN             28.3
+Hillcrest            20.2             17.5
+Riverside            13.5             12.6
+ALL ZONES            12.3             14.3
+zone             Central  Eastgate  Hillcrest  Riverside
+period                                                  
+Oct 5 to Nov 15     33.2      17.7       19.9       29.1
+Sep 1 to Oct 4      40.2       0.0       26.3       33.5

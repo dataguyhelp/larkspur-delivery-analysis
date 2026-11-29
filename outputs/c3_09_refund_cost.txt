@@ -1,0 +1,9 @@
+refunded orders: 23 | value: 792.52
+late and refunded share of late: 6.4 %
+refunded with a missing order_total: 1
+           refunds   value
+zone                      
+Central          2   67.59
+Eastgate         4  144.89
+Hillcrest        7   223.4
+Riverside       10  356.64

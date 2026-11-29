@@ -1,0 +1,8 @@
+zone    Central  Riverside  Hillcrest  Eastgate
+driver                                         
+Ana          51         34         13         3
+Ben          49         36         14         1
+Carla        49         36         14         1
+Dev          42         33         22         4
+Elif         29         47         21         3
+Marco         6         12         45        37

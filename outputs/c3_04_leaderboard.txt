@@ -1,0 +1,8 @@
+        deliveries  late_pct
+driver                      
+Carla          478      10.9
+Ben            479      11.9
+Dev            302      11.9
+Elif           311      11.9
+Ana            483      14.5
+Marco          632      17.4

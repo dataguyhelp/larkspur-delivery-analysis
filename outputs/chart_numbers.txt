@@ -1,0 +1,29 @@
+weekly late pct, min and max: 9.6, 17.3
+leaderboard:
+driver
+Carla    10.9
+Elif     11.9
+Ben      11.9
+Dev      11.9
+Ana      14.5
+Marco    17.4
+
+marco vs others:
+     zone           who  rate   n
+  Central Everyone else   6.2 931
+  Central         Marco   7.7  39
+ Eastgate Everyone else  47.8  46
+ Eastgate         Marco  24.5 233
+Hillcrest Everyone else  21.7 322
+Hillcrest         Marco  15.5 284
+Riverside Everyone else  13.5 754
+Riverside         Marco   7.9  76
+
+before/after:
+period     after  before
+zone                    
+Central      6.5     6.1
+Eastgate    28.3     NaN
+Hillcrest   17.5    20.2
+Riverside   12.6    13.5
+All zones   14.3    12.3
