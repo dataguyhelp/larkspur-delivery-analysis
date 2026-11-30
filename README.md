@@ -69,7 +69,8 @@ larkspur-delivery-analysis/
   README.md
   requirements.txt
   data/        raw data (deliveries_raw.csv, zones.csv)
-  code/        make_data.py (how the practice data was generated), run_steps.py, make_charts.py, run_project.py
+  code/        make_data.py, run_steps.py, make_charts.py, run_project.py
+               (make_data.py is how the practice data was generated)
   outputs/     results of every step, and the cleaned file
   charts/      the charts used in the video
   practice/    starter.py, a copy of the data, answer_check.md
