@@ -1,6 +1,6 @@
 # Larkspur Meals: are deliveries getting later, and where?
 
-A complete data analytics project in Python, from a messy export to a finding you can defend. It goes with the DataGuy video "Data Analytics Project in Python | End-to-End for Your Portfolio" on YouTube (@Dataguy_help).
+A complete data analytics project in Python, from a messy export to a finding you can defend. It goes with the video "Data Analytics Project in Python | End-to-End for Your Portfolio" on the @dataguy_help YouTube channel: https://www.youtube.com/@Dataguy_help
 
 **Practice data.** Larkspur Meals is a made-up company. Every delivery, driver and amount in this repo is invented.
 
